@@ -1,0 +1,19 @@
+{
+  "name": "hr-dashboard",
+  "version": "1.0.0",
+  "description": "HR Dashboard built with Vue.js 3, Composition API, and Pinia",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.3.4",
+    "pinia": "^2.1.6",
+    "vue-router": "^4.2.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.2.3",
+    "vite": "^4.4.5"
+  }
+}
